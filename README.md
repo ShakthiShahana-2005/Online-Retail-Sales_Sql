@@ -20,4 +20,4 @@ window functions.
 - Fashion was the top category (₹78,552).
 
 ## How to run
-Run retail_sales_queries.sql in MySQL.
+retail_sales_practice_database.sql
